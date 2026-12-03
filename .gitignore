@@ -1,0 +1,14 @@
+# Generated build output and local IDE state.
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+*.iws
+*.ipr
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific SDK paths and logs.
+local.properties
+*.log
