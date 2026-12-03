@@ -1,5 +1,7 @@
 # ChessGuiAndCore
 
+[Русский](README_rus.md) | [English](README_en.md)
+
 Две библиотеки с общим Git-репозиторием и собственным Gradle Wrapper:
 
 | Библиотека | Назначение | Выпуск |
@@ -211,7 +213,8 @@ Android SDK и Compose для ядра не требуются; `google()` та�
 
 ```text
 ChessGuiAndCore/
-├── README.md
+├── README_rus.md
+├── README_en.md
 ├── .gitignore
 ├── .codex-local/skills/
 │   ├── ai-collaboration/SKILL.md
